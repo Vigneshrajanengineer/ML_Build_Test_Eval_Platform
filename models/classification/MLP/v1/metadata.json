@@ -1,0 +1,65 @@
+{
+    "model_name": "MLP",
+    "problem_type": "Classification",
+    "version": "v1",
+    "dataset_shape": [
+        150,
+        5
+    ],
+    "target_column": "target",
+    "features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "numeric_features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": "auto",
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+            100
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "max_fun": 15000,
+        "max_iter": 500,
+        "momentum": 0.9,
+        "n_iter_no_change": 10,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+    },
+    "metrics": {
+        "Model": "MLP",
+        "Accuracy": 0.9666666666666667,
+        "Precision": 0.9696969696969696,
+        "Recall": 0.9666666666666667,
+        "F1": 0.9665831244778613
+    },
+    "training_rows": 120,
+    "testing_rows": 30,
+    "saved_at": "2026-08-18T17:09:23.057461",
+    "model_path": "models\\classification\\MLP\\v1\\model.joblib"
+}

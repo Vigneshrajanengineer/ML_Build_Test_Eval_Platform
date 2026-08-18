@@ -1,0 +1,44 @@
+{
+    "model_name": "AdaBoost",
+    "problem_type": "Classification",
+    "version": "v1",
+    "dataset_shape": [
+        150,
+        5
+    ],
+    "target_column": "target",
+    "features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "numeric_features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "estimator": null,
+        "learning_rate": 1.0,
+        "n_estimators": 50,
+        "random_state": 42
+    },
+    "metrics": {
+        "Model": "AdaBoost",
+        "Accuracy": 0.9333333333333333,
+        "Precision": 0.9333333333333333,
+        "Recall": 0.9333333333333333,
+        "F1": 0.9333333333333333
+    },
+    "training_rows": 120,
+    "testing_rows": 30,
+    "saved_at": "2026-08-18T17:09:19.973111",
+    "model_path": "models\\classification\\AdaBoost\\v1\\model.joblib"
+}

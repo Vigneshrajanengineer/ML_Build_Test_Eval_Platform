@@ -1,0 +1,78 @@
+{
+    "model_name": "MLP",
+    "problem_type": "Regression",
+    "version": "v1",
+    "dataset_shape": [
+        442,
+        11
+    ],
+    "target_column": "target",
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "numeric_features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": "auto",
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+            100
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "loss": "squared_error",
+        "max_fun": 15000,
+        "max_iter": 500,
+        "momentum": 0.9,
+        "n_iter_no_change": 10,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+    },
+    "metrics": {
+        "Model": "MLP",
+        "MAE": 52.55432585541807,
+        "MSE": 4586.33032130712,
+        "RMSE": 67.72245064457665,
+        "R2": 0.13435278206381673
+    },
+    "training_rows": 353,
+    "testing_rows": 89,
+    "saved_at": "2026-08-18T15:16:12.915792",
+    "model_path": "models\\regression\\MLP\\v1\\model.joblib"
+}

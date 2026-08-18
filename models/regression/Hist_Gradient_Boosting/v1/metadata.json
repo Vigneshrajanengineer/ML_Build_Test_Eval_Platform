@@ -1,0 +1,73 @@
+{
+    "model_name": "Hist Gradient Boosting",
+    "problem_type": "Regression",
+    "version": "v1",
+    "dataset_shape": [
+        442,
+        11
+    ],
+    "target_column": "target",
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "numeric_features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "categorical_features": "from_dtype",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "metrics": {
+        "Model": "Hist Gradient Boosting",
+        "MAE": 45.02268158058223,
+        "MSE": 3249.9171423794664,
+        "RMSE": 57.00804454091954,
+        "R2": 0.38659417535758733
+    },
+    "training_rows": 353,
+    "testing_rows": 89,
+    "saved_at": "2026-08-18T15:16:11.933889",
+    "model_path": "models\\regression\\Hist_Gradient_Boosting\\v1\\model.joblib"
+}

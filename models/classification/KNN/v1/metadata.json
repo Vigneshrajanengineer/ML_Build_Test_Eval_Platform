@@ -1,0 +1,48 @@
+{
+    "model_name": "KNN",
+    "problem_type": "Classification",
+    "version": "v1",
+    "dataset_shape": [
+        150,
+        5
+    ],
+    "target_column": "target",
+    "features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "numeric_features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "algorithm": "auto",
+        "leaf_size": 30,
+        "metric": "minkowski",
+        "metric_params": null,
+        "n_jobs": null,
+        "n_neighbors": 5,
+        "p": 2,
+        "weights": "uniform"
+    },
+    "metrics": {
+        "Model": "KNN",
+        "Accuracy": 0.9333333333333333,
+        "Precision": 0.9444444444444445,
+        "Recall": 0.9333333333333333,
+        "F1": 0.9326599326599326
+    },
+    "training_rows": 120,
+    "testing_rows": 30,
+    "saved_at": "2026-08-18T17:09:22.457619",
+    "model_path": "models\\classification\\KNN\\v1\\model.joblib"
+}

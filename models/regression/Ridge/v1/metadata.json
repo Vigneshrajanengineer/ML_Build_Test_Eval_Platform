@@ -1,0 +1,60 @@
+{
+    "model_name": "Ridge",
+    "problem_type": "Regression",
+    "version": "v1",
+    "dataset_shape": [
+        442,
+        11
+    ],
+    "target_column": "target",
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "numeric_features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "alpha": 1.0,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+    },
+    "metrics": {
+        "Model": "Ridge",
+        "MAE": 42.81199941834889,
+        "MSE": 2892.014565750172,
+        "RMSE": 53.77745406534389,
+        "R2": 0.45414652070698236
+    },
+    "training_rows": 353,
+    "testing_rows": 89,
+    "saved_at": "2026-08-18T15:16:10.146802",
+    "model_path": "models\\regression\\Ridge\\v1\\model.joblib"
+}

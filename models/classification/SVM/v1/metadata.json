@@ -1,0 +1,55 @@
+{
+    "model_name": "SVM",
+    "problem_type": "Classification",
+    "version": "v1",
+    "dataset_shape": [
+        150,
+        5
+    ],
+    "target_column": "target",
+    "features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "numeric_features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+    },
+    "metrics": {
+        "Model": "SVM",
+        "Accuracy": 0.9666666666666667,
+        "Precision": 0.9696969696969696,
+        "Recall": 0.9666666666666667,
+        "F1": 0.9665831244778613
+    },
+    "training_rows": 120,
+    "testing_rows": 30,
+    "saved_at": "2026-08-18T17:09:22.517179",
+    "model_path": "models\\classification\\SVM\\v1\\model.joblib"
+}

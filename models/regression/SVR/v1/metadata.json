@@ -1,0 +1,63 @@
+{
+    "model_name": "SVR",
+    "problem_type": "Regression",
+    "version": "v1",
+    "dataset_shape": [
+        442,
+        11
+    ],
+    "target_column": "target",
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "numeric_features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "C": 1.0,
+        "cache_size": 200,
+        "coef0": 0.0,
+        "degree": 3,
+        "epsilon": 0.1,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+    },
+    "metrics": {
+        "Model": "SVR",
+        "MAE": 56.02947330400618,
+        "MSE": 4332.738479345716,
+        "RMSE": 65.82354046498651,
+        "R2": 0.1822169909423953
+    },
+    "training_rows": 353,
+    "testing_rows": 89,
+    "saved_at": "2026-08-18T15:16:12.053616",
+    "model_path": "models\\regression\\SVR\\v1\\model.joblib"
+}

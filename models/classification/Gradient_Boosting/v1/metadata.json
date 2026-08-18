@@ -1,0 +1,60 @@
+{
+    "model_name": "Gradient Boosting",
+    "problem_type": "Classification",
+    "version": "v1",
+    "dataset_shape": [
+        150,
+        5
+    ],
+    "target_column": "target",
+    "features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "numeric_features": [
+        "sepal length (cm)",
+        "sepal width (cm)",
+        "petal length (cm)",
+        "petal width (cm)"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 100,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 1.0,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "metrics": {
+        "Model": "Gradient Boosting",
+        "Accuracy": 0.9666666666666667,
+        "Precision": 0.9696969696969696,
+        "Recall": 0.9666666666666667,
+        "F1": 0.9665831244778613
+    },
+    "training_rows": 120,
+    "testing_rows": 30,
+    "saved_at": "2026-08-18T17:09:19.707778",
+    "model_path": "models\\classification\\Gradient_Boosting\\v1\\model.joblib"
+}

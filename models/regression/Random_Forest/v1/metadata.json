@@ -1,0 +1,70 @@
+{
+    "model_name": "Random Forest",
+    "problem_type": "Regression",
+    "version": "v1",
+    "dataset_shape": [
+        442,
+        11
+    ],
+    "target_column": "target",
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "numeric_features": [
+        "age",
+        "sex",
+        "bmi",
+        "bp",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+    ],
+    "categorical_features": [],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "tuning_method": "None",
+    "best_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": null,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "metrics": {
+        "Model": "Random Forest",
+        "MAE": 44.171235955056176,
+        "MSE": 2959.180561797753,
+        "RMSE": 54.398350726816645,
+        "R2": 0.44146927036843053
+    },
+    "training_rows": 353,
+    "testing_rows": 89,
+    "saved_at": "2026-08-18T15:16:10.774668",
+    "model_path": "models\\regression\\Random_Forest\\v1\\model.joblib"
+}
